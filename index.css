@@ -1,0 +1,118 @@
+ .u-section-1 {
+  background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url('np://user.desktop.nicepage.com/Site_3060703263/images/cb551b85a8d38276e986d2c729c455883499a880583f4ca7dac13723f3b2d5978b84f482807bd4f36d9b3af9c91bff4e85c5f59202416cb0c36d95_1280.jpg?rand=c6eb');
+  background-position: 50% 50%;
+  background-repeat: no-repeat;
+  background-size: cover, cover;
+}
+
+.u-section-1 .u-image-1 {
+  min-height: 982px;
+  background-image: url("images/restaurant.jpg");
+  background-position: 50% 50%;
+}
+
+.u-section-1 .u-text-1 {
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-size: 3rem;
+  width: 740px;
+  font-weight: 400;
+  margin: 189px auto 60px;
+}
+
+@media (max-width: 1199px) {
+  .u-section-1 .u-image-1 {
+    min-height: 810px;
+  }
+
+  .u-section-1 .u-text-1 {
+    margin-top: 229px;
+  }
+}
+
+@media (max-width: 991px) {
+  .u-section-1 .u-image-1 {
+    min-height: 620px;
+  }
+
+  .u-section-1 .u-text-1 {
+    width: 720px;
+    margin-top: 209px;
+  }
+}
+
+@media (max-width: 767px) {
+   .u-section-1 {
+    background-size: 115%;
+  }
+
+  .u-section-1 .u-image-1 {
+    min-height: 465px;
+  }
+
+  .u-section-1 .u-text-1 {
+    font-size: 2.25rem;
+    width: 540px;
+    margin-top: 204px;
+  }
+}
+
+@media (max-width: 575px) {
+  .u-section-1 .u-image-1 {
+    min-height: 293px;
+  }
+
+  .u-section-1 .u-text-1 {
+    font-size: 1.5rem;
+    width: 340px;
+    margin-top: 122px;
+  }
+} .u-section-2 {
+  filter: none;
+}
+
+.u-section-2 .u-sheet-1 {
+  min-height: 731px;
+}
+
+.u-section-2 .u-image-1 {
+  filter: none;
+}
+
+.u-section-2 .u-text-1 {
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-size: 3rem;
+  font-weight: 400;
+  margin: 98px 127px 60px 273px;
+}
+
+@media (max-width: 1199px) {
+  .u-section-2 .u-image-1 {
+    inset: auto;
+  }
+
+  .u-section-2 .u-text-1 {
+    margin-right: 27px;
+    margin-left: 173px;
+  }
+}
+
+@media (max-width: 991px) {
+  .u-section-2 .u-text-1 {
+    margin-right: 0;
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .u-section-2 .u-text-1 {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 575px) {
+  .u-section-2 .u-text-1 {
+    font-size: 2rem;
+  }
+}
